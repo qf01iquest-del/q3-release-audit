@@ -1,0 +1,30 @@
+{
+  "release_branch_commit": "1dffadaf598b83c991a16fdc9c9999fed88bf820",
+  "blocking_services": [
+    "svc-analytics-014",
+    "svc-audit-019",
+    "svc-billing-007",
+    "svc-catalog-010",
+    "svc-checkout-009",
+    "svc-claims-025",
+    "svc-exports-023",
+    "svc-gateway-006",
+    "svc-identity-003",
+    "svc-imports-024",
+    "svc-inventory-008",
+    "svc-ledger-002",
+    "svc-media-016",
+    "svc-notify-005",
+    "svc-payments-001",
+    "svc-pricing-011",
+    "svc-profile-017",
+    "svc-recommend-015",
+    "svc-reporting-020",
+    "svc-returns-013",
+    "svc-scheduler-021",
+    "svc-search-004",
+    "svc-session-018",
+    "svc-shipment-012",
+    "svc-webhooks-022"
+  ]
+}
